@@ -1,0 +1,3 @@
+- insert:
+    - id: plugin-balance
+      name: dsh-balance-guard
